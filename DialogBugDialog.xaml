@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Border xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+        xmlns:xaml="http://prismlibrary.com"
+        xmlns:local="clr-namespace:DialogBug"
+        xaml:DialogLayout.LayoutBounds="0.5, 0.4, -1, -1"
+        xaml:DialogLayout.RelativeWidthRequest="0.70"
+        xaml:DialogLayout.UseMask="True"
+        x:DataType="local:DialogBugDialogViewModel"
+        Stroke="#cccccc"
+        BackgroundColor="#f5f5f5"
+        Padding="0"
+        x:Class="DialogBug.DialogBugDialog">
+    <Label Text="Hello World"></Label>
+</Border>
